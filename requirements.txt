@@ -1,0 +1,9 @@
+Django>=4.2,<5.0
+ djangorestframework>=3.14
+ djangorestframework-simplejwt>=5.3
+ drf-yasg[validation]>=1.21
+ PyYAML>=6.0
+ uritemplate>=4.1
+ coreapi>=2.3
+ coreschema>=0.0.4
+ django-cors-headers>=4.0
