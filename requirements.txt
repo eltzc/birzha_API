@@ -7,3 +7,15 @@ Django>=4.2,<5.0
  coreapi>=2.3
  coreschema>=0.0.4
  django-cors-headers>=4.0
+
+# Для PostgreSQL
+psycopg2-binary>=2.9
+
+# Для экспорта XLSX
+openpyxl>=3.1
+
+# Для раздачи статики в проде/докере
+whitenoise>=6.6
+
+# WSGI сервер для контейнера
+gunicorn>=21.2
